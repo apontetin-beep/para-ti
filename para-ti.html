@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Para ti 💛</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+   body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* fondo base rosita */
+  background:
+    url("lado-izq.jpeg") left top repeat-y,
+    url("lado-der.jpeg") right top repeat-y,
+    linear-gradient(160deg, #fff0f4, #f7f3ff);
+  background-size: 160px auto, 160px auto, auto;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+    .card {
+      background: #fff;
+      max-width: 460px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+      overflow: hidden;
+      border: 1px solid rgba(255, 163, 188, 0.3);
+    }
+    .header {
+      background: #ff9bb5;
+      color: #fff;
+      padding: 18px 20px 16px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+    .header p {
+      margin: 6px 0 0;
+      font-size: 0.85rem;
+      opacity: 0.93;
+    }
+    .content {
+      padding: 20px 22px 24px;
+    }
+    .img-block {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      background: #eee;
+    }
+    .img-block img {
+      width: 100%;
+      display: block;
+    }
+    h2 {
+      font-size: 1.02rem;
+      margin-top: 0;
+    }
+    p {
+      line-height: 1.5;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #fff4d6;
+      color: #c05b46;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    .button {
+      background: #7b5cff;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+    #extra {
+      display: none;
+      margin-top: 12px;
+      background: #f9f5ff;
+      padding: 10px 12px 4px;
+      border-radius: 12px;
+    }
+    .footer {
+      font-size: 0.8rem;
+      color: #666;
+      margin-top: 14px;
+    }
+    .ps {
+      background: #fff6e7;
+      padding: 10px 12px;
+      border-radius: 12px;
+      margin-top: 12px;
+      font-size: 0.78rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- inicio con color y corazones -->
+    <div class="header">
+      <h1>💛 Hola tú 💛</h1>
+      <p>Esto es algo pequeño, hecho por mí, para ver si me sale… y para que veas que sigo siendo detallista contigo.</p>
+    </div>
+
+    <div class="content">
+      <span class="tag">25.01.2020 · McDonald's después del cole 🍟</span>
+      <!-- primera imagen: la selfie antigua -->
+      <div class="img-block">
+        <img src="antiguo.jpeg" alt="Foto antigua de los dos">
+      </div>
+
+      <p>
+        Me acuerdo más o menos de ese día, jaja. Creo que salíamos del colegio los dos... o capaz tú te habías fugado del tuyo, no sé 🤭. Lo cierto es que terminamos juntos comiendo y riéndonos como siempre.
+      </p>
+
+      <p>
+       Ya habíamos estado juntos desde antes, y justo cuando pensé que lo difícil sería cambiar de colegio, me di cuenta de que ni la distancia pudo con nosotros. Aunque ya no nos veíamos todos los días, seguíamos sintiendo lo mismo... ese amor fuerte, inocente y real que solo nosotros entendíamos.
+      </p>
+
+      <p>
+        Hoy ese amor sigue vivo, pero ha cambiado. Ya no es el de un niño que no valora lo que tiene; ahora es el de alguien que ama de verdad, con paciencia, con calma, incluso si toca esperar.
+      </p>
+      <p>
+        Y aunque el tiempo pasó, sigo sintiendo contigo esa parte mía que solo tú conoces: la versión más sincera, cariñosa y vulnerable de mí… la de un hombre que sigue tan enamorado como entonces.
+      </p>
+
+      <!-- segunda imagen: futuro juntos -->
+      <h2>Cómo me imagino que será 💭</h2>
+      <div class="img-block">
+        <img src="nosotros.jpeg" alt="Nosotros en un futuro con gatitos">
+      </div>
+      <p>
+        Quise poner esta imagen porque así me gustaría que nos viéramos en unos años: tú y yo, en nuestro propio espacio, con nuestros gatitos correteando por ahí y la tranquilidad de saber que, después de tanto, lo logramos.
+      </p>
+      <p>
+        Me gusta imaginar que llegamos a ese punto donde ya no hay distancias, ni llamadas pendientes, ni despedidas. Solo nosotros, compartiendo lo cotidiano: preparar el desayuno juntos, ver pelis abrazados, discutir por tonterías y reconciliarnos con un beso. Esa vida sencilla pero llena de amor que siempre soñé contigo.
+</p>
+ <p>
+        Porque si algo tengo claro, es que no busco una historia perfecta, sino una real... de esas que se construyen día a día, con paciencia, cariño y detalles.
+Y eso es lo que estoy buscando contigo: algo que dure, que crezca, que se sienta como hogar.
+      <!-- botón para mostrar lo que no siempre dices -->
+      <button class="button" onclick="document.getElementById('extra').style.display='block'; this.style.display='none';">
+        Leer lo que no siempre digo
+      </button>
+
+      <div id="extra">
+        <p>
+         Te lo escribo porque quiero ser honesto contigo… porque después de tanto tiempo, sigo sintiendo algo que nunca se fue.
+        </p>
+        <p>
+          He aprendido mucho desde aquellos días. Aprendí que el amor no es solo estar juntos, sino cuidar, respetar y saber esperar. Que a veces uno necesita perderse un poco para encontrarse de nuevo, más maduro, más consciente de lo que realmente vale la pena.
+        </p>
+        <p>
+         Y tú, para mí, sigues valiendo la pena.
+No porque seas un recuerdo bonito, sino porque cuando pienso en el futuro, todavía te imagino ahí… riéndote, hablándome de tus cosas, haciendo de mi vida un lugar más cálido.
+        </p>
+        <p>
+         No busco revivir el pasado; busco construir algo nuevo, pero con el mismo corazón que siempre fue tuyo, solo que ahora más fuerte, más real y más dispuesto a cuidar lo que antes no supe cuidar.
+        </p>
+        <p>
+         Si el destino nos da otra oportunidad, esta vez quiero enamorarte de nuevo... despacio, con detalles, con verdad.
+Porque sigo creyendo que lo nuestro merece un “otra vez”.
+        </p>
+        <p>
+          — Jose 💛
+        </p>
+      </div>
+
+      <!-- PS -->
+      <div class="ps">
+        <strong>PD:</strong> Si te gustó esto, dímelo… y te prometo que seguiré haciendo más detalles así, aunque sean virtuales, solo para recordarte que mi amor y mi romanticismo no se apagan con la distancia. ✨
+      </div>
+
+      <div class="footer">
+        Hecho con cariño, código y recuerdos 🧡
+      </div>
+    </div>
+  </div>
+
+  <!-- no hace falta JS aparte, solo lo de arriba -->
+</body>
+</html>
